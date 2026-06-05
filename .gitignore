@@ -1,0 +1,21 @@
+# Python Environment Sandbox Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Isolated Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Custom Compression Reference Artifacts
+*.dict
+
+# Input/Output Data Payload Sandboxes
+compressed_files/*
+decompressed_files/*
+!compressed_files/.gitkeep
+!decompressed_files/.gitkeep
